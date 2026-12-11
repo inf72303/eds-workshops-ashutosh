@@ -323,3 +323,10 @@ main .section.highlight {
   margin: 0;
   padding: 40px 0;
 }
+
+main .section.highlight-color {
+  background-color: #808080;
+  color: #e41010;
+  margin: 0;
+  padding: 40px 0;
+}
