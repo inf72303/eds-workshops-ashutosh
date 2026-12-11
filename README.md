@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--eds-workshops--inf72303.aem.page/
-- Live: https://main--eds-workshops--inf72303.aem.live/
+- Preview: https://main--eds-workshops-ashutosh--inf72303.aem.page/
+- Live: https://main--eds-workshops-ashutosh--inf72303.aem.live/
 
 ## Documentation
 
