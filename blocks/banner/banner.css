@@ -1,0 +1,118 @@
+.banner {
+  --banner-accent: #e83e8c;
+  --banner-text: #fff;
+  --banner-bg: #1e4fd8;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  padding: 32px 24px;
+  border-radius: 24px;
+  background: var(--banner-bg);
+  color: var(--banner-text);
+  overflow: hidden;
+}
+
+.banner .banner-content::before {
+  content: '';
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin-bottom: 20px;
+  background: var(--banner-text);
+}
+
+.banner .banner-content .banner-tagline {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #ffd1e6;
+}
+
+.banner .banner-content h1,
+.banner .banner-content h2,
+.banner .banner-content h3 {
+  margin: 0 0 16px;
+  font-size: clamp(36px, 6vw, 64px);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--banner-text);
+}
+
+.banner .banner-content h1 em,
+.banner .banner-content h2 em,
+.banner .banner-content h3 em {
+  font-style: normal;
+  font-weight: 400;
+}
+
+.banner .banner-content p {
+  margin: 0 0 16px;
+  max-width: 420px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: rgb(255 255 255 / 85%);
+}
+
+.banner .banner-content .banner-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.banner .banner-button {
+  display: inline-block;
+  padding: 10px 22px;
+  border: 2px solid var(--banner-accent);
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.banner .banner-button.primary {
+  background: var(--banner-accent);
+  color: #fff;
+}
+
+.banner .banner-button.secondary {
+  border-color: #fff;
+  background: transparent;
+  color: #fff;
+}
+
+.banner .banner-button:hover,
+.banner .banner-button:focus-visible {
+  background: #fff;
+  border-color: #fff;
+  color: var(--banner-bg);
+}
+
+.banner .banner-image picture,
+.banner .banner-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.banner .banner-image img {
+  max-height: 420px;
+  object-fit: contain;
+}
+
+@media (width >= 900px) {
+  .banner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px;
+    padding: 48px;
+  }
+}
